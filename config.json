@@ -1,0 +1,9 @@
+{
+  "appName": "repo-test-harness",
+  "environment": "staging",
+  "version": "1.0.0",
+  "features": {
+    "enableLogging": true,
+    "maxRetries": 3
+  }
+}
